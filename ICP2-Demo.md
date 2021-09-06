@@ -17,13 +17,19 @@ The below screenshot shows the above three tags with their relevant comments
 * at least four block and inline elements
 * images at appropriate locations in the HTML file and should be clickable,i.e., when you click the image, it should redirect you to the location of the image in a new tab
 
+Below, we have used two divs and span elements. As part of the next question, we already have covered the main block elements, so I have done it separately again. Whereas, it follows the same with inline elements but has written 1 or 2 inline elements to make it two.
+
 ![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/1-2.PNG)
 
 * any relevant video/YouTube video. The video should have controls like play, pause, etc.
 
+I have used the video tag and used some basic CSS to align it to the center. 
+
 ![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/1-3.PNG)
 
 ### Outputs for HTML Task
+
+All the output tags are self-explanatory. Please let me know if I need something else to be defined.
 
 ![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/1-4.PNG)
 
@@ -42,6 +48,8 @@ The below screenshot shows the above three tags with their relevant comments
 
 2. As shown in ImageI, add the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of Google.
 
+I have modified the source code to put the bell icon, Gmail profile picture at the corner. I have also followed the grid method to create the recent tabs block and align it to the center.
+
 ![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/2-2.PNG)
 
 ![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/2-3.PNG)
@@ -58,6 +66,7 @@ The below screenshot shows the above three tags with their relevant comments
 * The cube should be center-aligned
 * No mandatory of colors (you can choose colors you like)
 
+Below screenshots show that I have created a class using color grid container and have also made sure that each grid is of 70px x 70px as per the question.
 
 ![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/3.PNG)
 
