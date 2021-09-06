@@ -1,6 +1,6 @@
 # Web_Lesson2: Introduction, HTML and CSS
 
-### HTML Task
+## HTML Task
 1. Create an HTML document named "index.html"
 
 2. The page should contain 
@@ -23,7 +23,7 @@ The below screenshot shows the above three tags with their relevant comments
 
 ![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/1-3.PNG)
 
-### Outputs
+### Outputs for HTML Task
 
 ![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/1-4.PNG)
 
@@ -32,3 +32,22 @@ The below screenshot shows the above three tags with their relevant comments
 ![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/1-6.PNG)
 
 ![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/1-7.PNG)
+
+
+## CSS Task
+
+1. Download the Source Code and run the starter code given in the'Inclass'folder with WebStorm
+
+![](![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/2-1.PNG))
+
+2. As shown in ImageI, add the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of Google.
+
+![](![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/2-2.PNG))
+
+![](![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/2-3.PNG))
+
+![](![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/2-4.PNG))
+
+![](![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/2-5.PNG))
+
+![](![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/2-6.PNG))
