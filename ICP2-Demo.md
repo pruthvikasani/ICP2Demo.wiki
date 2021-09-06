@@ -7,7 +7,9 @@
 * paragraphs
 * Headings
 * unordered list
-The below screenshot shows the above three tags and later shows their output.
+
+The below screenshot shows the above three tags with their relevant comments
+
 ![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/1-1.PNG)
 
 * ordered list
@@ -17,6 +19,16 @@ The below screenshot shows the above three tags and later shows their output.
 
 ![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/1-2.PNG)
 
-•any relevant video/YouTube video. The video should have controls like play, pause, etc.
+* any relevant video/YouTube video. The video should have controls like play, pause, etc.
 
 ![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/1-3.PNG)
+
+### Outputs
+
+![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/1-4.PNG)
+
+![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/1-5.PNG)
+
+![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/1-6.PNG)
+
+![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/1-7.PNG)
