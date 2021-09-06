@@ -51,3 +51,14 @@ The below screenshot shows the above three tags with their relevant comments
 ![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/2-5.PNG)
 
 ![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/2-6.PNG)
+
+3. As shown in the Image II, create a 'cube-shaped color grid' using HTML <div>, <span> elements and CSS elements
+
+* Each color grid should be 70 × 70
+* The cube should be center-aligned
+* No mandatory of colors (you can choose colors you like)
+
+
+![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/3.PNG)
+
+![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/3-1PNG)
