@@ -61,4 +61,4 @@ The below screenshot shows the above three tags with their relevant comments
 
 ![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/3.PNG)
 
-![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/3-1PNG)
+![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/3-1.PNG)
