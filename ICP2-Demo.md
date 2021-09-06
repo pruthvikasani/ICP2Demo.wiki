@@ -38,16 +38,16 @@ The below screenshot shows the above three tags with their relevant comments
 
 1. Download the Source Code and run the starter code given in the'Inclass'folder with WebStorm
 
-![](![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/2-1.PNG))
+![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/2-1.PNG)
 
 2. As shown in ImageI, add the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of Google.
 
-![](![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/2-2.PNG))
+![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/2-2.PNG)
 
-![](![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/2-3.PNG))
+![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/2-3.PNG)
 
-![](![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/2-4.PNG))
+![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/2-4.PNG)
 
-![](![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/2-5.PNG))
+![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/2-5.PNG)
 
-![](![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/2-6.PNG))
+![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/2-6.PNG)
